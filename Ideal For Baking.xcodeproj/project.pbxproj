@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		86A688442EBC9C6000D51961 /* Chicken Feed Helper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Chicken Feed Helper.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		86A688442EBC9C6000D51961 /* Ideal For Baking.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Ideal For Baking.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -40,7 +40,7 @@
 		86A688452EBC9C6000D51961 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				86A688442EBC9C6000D51961 /* Chicken Feed Helper.app */,
+				86A688442EBC9C6000D51961 /* Ideal For Baking.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		86A688432EBC9C6000D51961 /* Chicken Feed Helper */ = {
+		86A688432EBC9C6000D51961 /* Ideal For Baking */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 86A688522EBC9C6100D51961 /* Build configuration list for PBXNativeTarget "Chicken Feed Helper" */;
+			buildConfigurationList = 86A688522EBC9C6100D51961 /* Build configuration list for PBXNativeTarget "Ideal For Baking" */;
 			buildPhases = (
 				86A688402EBC9C6000D51961 /* Sources */,
 				86A688412EBC9C6000D51961 /* Frameworks */,
@@ -63,11 +63,11 @@
 			fileSystemSynchronizedGroups = (
 				86A688462EBC9C6000D51961 /* Chicken Feed Helper */,
 			);
-			name = "Chicken Feed Helper";
+			name = "Ideal For Baking";
 			packageProductDependencies = (
 			);
 			productName = "Chicken Feed Helper";
-			productReference = 86A688442EBC9C6000D51961 /* Chicken Feed Helper.app */;
+			productReference = 86A688442EBC9C6000D51961 /* Ideal For Baking.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 86A6883F2EBC9C6000D51961 /* Build configuration list for PBXProject "Chicken Feed Helper" */;
+			buildConfigurationList = 86A6883F2EBC9C6000D51961 /* Build configuration list for PBXProject "Ideal For Baking" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				86A688432EBC9C6000D51961 /* Chicken Feed Helper */,
+				86A688432EBC9C6000D51961 /* Ideal For Baking */,
 			);
 		};
 /* End PBXProject section */
@@ -254,11 +254,13 @@
 				DEVELOPMENT_ASSET_PATHS = "\"Chicken Feed Helper/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Ideal For Baking";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -266,9 +268,13 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.app.Chicken-Feed-Helper";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -282,11 +288,13 @@
 				DEVELOPMENT_ASSET_PATHS = "\"Chicken Feed Helper/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Ideal For Baking";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -294,16 +302,20 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.app.Chicken-Feed-Helper";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		86A6883F2EBC9C6000D51961 /* Build configuration list for PBXProject "Chicken Feed Helper" */ = {
+		86A6883F2EBC9C6000D51961 /* Build configuration list for PBXProject "Ideal For Baking" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				86A688502EBC9C6100D51961 /* Debug */,
@@ -312,7 +324,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		86A688522EBC9C6100D51961 /* Build configuration list for PBXNativeTarget "Chicken Feed Helper" */ = {
+		86A688522EBC9C6100D51961 /* Build configuration list for PBXNativeTarget "Ideal For Baking" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				86A688532EBC9C6100D51961 /* Debug */,
